@@ -2,9 +2,15 @@
 # Python virtual environment
 .venv/
 
-# Large satellite datasets
+# Raw source datasets: keep locally
 data/raw/
-data/processed/
+
+# Processed datasets: ignore by default
+data/processed/*
+
+# Allow annual LST deliverables
+!data/processed/LST_annual/
+!data/processed/LST_annual/**
 
 # Python cache files
 __pycache__/
