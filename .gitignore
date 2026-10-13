@@ -1,0 +1,15 @@
+
+# Python virtual environment
+.venv/
+
+# Large satellite datasets
+data/raw/
+data/processed/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Temporary files
+.DS_Store
+Thumbs.db
