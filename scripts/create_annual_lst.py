@@ -6,7 +6,6 @@ import numpy as np
 import rasterio
 
 
-# Locate the project folders.
 PROJECT_FOLDER = Path(__file__).resolve().parent.parent
 
 INPUT_FOLDER = PROJECT_FOLDER / "data" / "processed" / "LST"
@@ -34,7 +33,6 @@ def create_annual_average(year, raster_files):
 
     for file_path in raster_files:
         with rasterio.open(file_path) as src:
-            # Read the raster while masking its NoData pixels.
             data = src.read(1, masked=True).astype(np.float32)
 
             if total is None:
@@ -42,7 +40,6 @@ def create_annual_average(year, raster_files):
                 count = np.zeros(data.shape, dtype=np.uint16)
                 reference_profile = src.profile.copy()
             else:
-                # All rasters must share the same grid.
                 if (
                     data.shape != total.shape
                     or src.transform != reference_profile["transform"]
@@ -58,7 +55,6 @@ def create_annual_average(year, raster_files):
             total[valid] += values[valid]
             count[valid] += 1
 
-    # Divide by the number of valid observations at each pixel.
     annual_mean = np.full(total.shape, -9999.0, dtype=np.float32)
 
     valid_pixels = count > 0
@@ -66,7 +62,6 @@ def create_annual_average(year, raster_files):
         total[valid_pixels] / count[valid_pixels]
     ).astype(np.float32)
 
-    # Save a compressed annual GeoTIFF.
     reference_profile.update(
         dtype="float32",
         count=1,

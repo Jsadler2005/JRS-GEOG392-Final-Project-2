@@ -1,21 +1,15 @@
 
-# Python virtual environment
 .venv/
 
-# Raw source datasets: keep locally
 data/raw/
 
-# Processed datasets: ignore by default
 data/processed/*
 
-# Allow annual LST deliverables
 !data/processed/LST_annual/
 !data/processed/LST_annual/**
 
-# Python cache files
 __pycache__/
 *.py[cod]
 
-# Temporary files
 .DS_Store
 Thumbs.db
