@@ -159,7 +159,7 @@ def create_map(result):
 
     ax.set_title(
         f"Texas PM₂.₅–LST Joint Hotspots — {year}\n"
-        f"Both variables at or above their annual 90th percentiles"
+        f"Both variables at or above their annual 75th percentiles"
     )
     ax.set_xlabel("Longitude")
     ax.set_ylabel("Latitude")
