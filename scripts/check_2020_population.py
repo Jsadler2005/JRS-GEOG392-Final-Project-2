@@ -5,7 +5,7 @@ import geopandas as gpd
 import pandas as pd
 
 
-# Project folders
+
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 GEOGRAPHY_FILE = (
@@ -43,7 +43,6 @@ def main():
 
     blocks = gpd.read_file(GEOGRAPHY_FILE)
 
-    # Compare the join keys as text to preserve leading zeros.
     population["SCTBKEY"] = population["SCTBKEY"].str.strip()
     blocks["SCTBKEY"] = blocks["SCTBKEY"].astype(str).str.strip()
 
