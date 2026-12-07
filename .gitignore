@@ -13,3 +13,23 @@ __pycache__/
 
 .DS_Store
 Thumbs.db
+
+# Large raw population datasets
+/data/popluation/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+
+# Raw datasets (download separately; see README.md)
+/data/ACAG_PM2.5 raw product/
+/data/popluation/
+/data/boundaries/tl_2025_us_county.zip
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
