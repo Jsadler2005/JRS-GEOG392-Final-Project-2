@@ -33,3 +33,10 @@ __pycache__/
 
 # Python cache
 __pycache__/
+# Local research notebooks
+/scripts/PM2.5_Texas.ipynb
+/scripts/PopulationExposure_trend.ipynb
+/scripts/Texas_County_PM25_Weighted_Exposure.ipynb
+
+# Python cache
+__pycache__/
