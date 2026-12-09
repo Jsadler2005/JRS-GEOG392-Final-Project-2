@@ -124,7 +124,7 @@ The generated analysis results are included in the repository.
 
 - **County-level exposure maps:** `outputs/maps/County_Population_Weighted_PM25/`
 - **County-level exposure table:** `outputs/tables/Texas_County_PM25_Exposure_2000_2023.csv`
-- **Statewide annual PM2.5 exposure table:** [View CSV](outputs/tables/pm25_population_exposure/Texas_PM25_Population_Exposure_2000_2023.csv)
+- **Statewide annual PM2.5 exposure table:** [View CSV](outputs/tables/PM25_Texas_Annual_Summary_2000_2023.csv)
 - **Population-weighted vs. unweighted exposure:** `outputs/figures/FigureA_Weighted_vs_Unweighted.png`
 - **Population weighting gap:** `outputs/figures/FigureB_Population_Weighting_Gap.png`
 
