@@ -3,44 +3,32 @@
 
 # In[1]:
 
+
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 from pathlib import Path
 
+# Find the repository root automatically
+def find_repo_root(start: Path) -> Path:
+    start = start.resolve()
+    for directory in (start, *start.parents):
+        if (directory / "scripts").is_dir() and (directory / "outputs").is_dir():
+            return directory
+    raise FileNotFoundError("Cannot locate the project root directory.")
 
-# =====================================
-# Project paths
-# =====================================
-
-# Locate the repository root based on the script location
 REPO_ROOT = Path(__file__).resolve().parents[1]
-
-# Input CSV containing annual statewide PM2.5 exposure
-csv_file = (
-    REPO_ROOT
-    / "outputs"
-    / "tables"
-    / "pm25_population_exposure"
-    / "Texas_PM25_Population_Exposure_2000_2023.csv"
-)
-
-# Output directory for figures
+csv_file = (REPO_ROOT.parent / "data" / "processed" 
+            / "Texas_PM25_Population_Exposure_2000_2023.csv")
+# Output directory for presentation figures
 output_dir = REPO_ROOT / "outputs" / "figures"
 
-# Create output directory if needed
 output_dir.mkdir(parents=True, exist_ok=True)
-
-# Verify project paths
 print("Repository root:", REPO_ROOT)
 print("Input CSV:", csv_file)
 print("Output directory:", output_dir)
-
-# Check input data availability
 if not csv_file.is_file():
-    raise FileNotFoundError(
-        f"Input CSV not found: {csv_file}"
-    )
+    raise FileNotFoundError(f"Input CSV not found: {csv_file}")
 
 # In[2]:
 
@@ -91,7 +79,7 @@ fig.savefig(output_dir / "FigureB_Population_Weighting_Gap.png", dpi=300, bbox_i
 plt.show()
 plt.close(fig)
 
-# In[5]:
+# In[6]:
 
 
 # Summary statistics
