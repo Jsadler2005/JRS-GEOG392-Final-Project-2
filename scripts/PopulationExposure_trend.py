@@ -18,8 +18,9 @@ def find_repo_root(start: Path) -> Path:
     raise FileNotFoundError("Cannot locate the project root directory.")
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-csv_file = (REPO_ROOT.parent / "data" / "processed" 
-            / "Texas_PM25_Population_Exposure_2000_2023.csv")
+csv_file = (REPO_ROOT.parent / "outputs" / "tables" /
+            / "Texas_County_PM25_Exposure_2000_2023.csv")
+
 # Output directory for presentation figures
 output_dir = REPO_ROOT / "outputs" / "figures"
 
