@@ -30,7 +30,7 @@ from rasterio.features import rasterize
 # =====================================
 
 # Locate the repository root based on the script location
-REPO_ROOT = Path(__file__).resolve().parents[2]
+REPO_ROOT = Path(__file__).resolve().parents[1]
 
 # Define the input data directory
 DATA_DIR = REPO_ROOT / "data"

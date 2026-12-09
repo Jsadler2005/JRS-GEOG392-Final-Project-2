@@ -14,7 +14,7 @@ from pathlib import Path
 # =====================================
 
 # Locate the repository root based on the script location
-REPO_ROOT = Path(__file__).resolve().parents[2]
+REPO_ROOT = Path(__file__).resolve().parents[1]
 
 # Input CSV containing annual statewide PM2.5 exposure
 csv_file = (
