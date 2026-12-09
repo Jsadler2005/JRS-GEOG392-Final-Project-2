@@ -130,6 +130,17 @@ The generated analysis results are included in the repository.
 
 The county-level exposure dataset contains 6,096 county-year records covering 254 Texas counties from 2000 to 2023.
 
+### PM2.5 Spatiotemporal Analysis
+
+The outputs are available in
+[`outputs/PM2.5_spatiotemporal_analysis/`](outputs/PM2.5_spatiotemporal_analysis/).
+
+- Annual PM2.5 summary statistics (2000–2023)
+- Annual mean PM2.5 concentrations and linear trends
+- Annual spatial distributions of PM2.5
+- Long-term mean and interannual variability maps
+- PM2.5 concentration changes between 2000 and 2023
+- Pixel-level linear trend maps
 
 ### Analysis Scripts
 
@@ -138,7 +149,7 @@ The county-level exposure dataset contains 6,096 county-year records covering 25
 | `scripts/PM2.5_Texas.py` | Preparation and processing of annual PM2.5 data for Texas |
 | `scripts/PopulationExposure_trend.py` | Comparison of population-weighted and unweighted PM2.5 exposure trends |
 | `scripts/Texas_County_PM25_Weighted_Exposure.py` | Calculation and visualization of county-level population-weighted PM2.5 exposure |
-
+| `scripts/PM25_Spatiotemporal_Analysis.py` | Analysis and visualization of annual PM2.5 concentrations, spatial variability, and long-term trends across Texas from 2000 to 2023 |
 
 
 \### Reproducibility
