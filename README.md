@@ -135,9 +135,9 @@ The county-level exposure dataset contains 6,096 county-year records covering 25
 
 | Python Script | Description |
 |---|---|
-| `scripts/corrected_output_scripts/PM2.5_Texas.py` | Preparation and processing of annual PM2.5 data for Texas |
-| `scripts/corrected_output_scripts/PopulationExposure_trend.py` | Comparison of population-weighted and unweighted PM2.5 exposure trends |
-| `scripts/corrected_output_scripts/Texas_County_PM25_Weighted_Exposure.py` | Calculation and visualization of county-level population-weighted PM2.5 exposure |
+| `scripts/PM2.5_Texas.py` | Preparation and processing of annual PM2.5 data for Texas |
+| `scripts/PopulationExposure_trend.py` | Comparison of population-weighted and unweighted PM2.5 exposure trends |
+| `scripts/Texas_County_PM25_Weighted_Exposure.py` | Calculation and visualization of county-level population-weighted PM2.5 exposure |
 
 
 
